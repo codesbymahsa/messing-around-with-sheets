@@ -5,6 +5,9 @@
 # Google service account keys (downloaded keys are named like <project>-<id>.json)
 *.json
 
+# Local state (rewritten by main.py on every run)
+src/last_row.txt
+
 # Python
 __pycache__/
 *.py[cod]
